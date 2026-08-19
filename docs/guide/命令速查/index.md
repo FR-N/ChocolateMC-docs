@@ -201,6 +201,51 @@
 | `/music hud ...` | 歌词 HUD |
 | `/music stop` / `/music mute` | 停止/静音 |
 
+## 建筑与创作
+
+### Architect（建筑师体系）
+
+| 命令 | 说明 |
+|------|------|
+| `/addarchitectapplication` | 申请成为建筑师 |
+| `/approverequest <玩家> <accept\|reject>` | 审批建筑师申请（审批人） |
+| `/requestblock <方块名> [数量]` | 申请建筑材料（建筑师，上限 1024/次） |
+| `/approveblock <请求ID> <approve\|reject>` | 方块申请投票（审批人） |
+| `/vote <建筑师> <revoke\|complete> [星数]` | 投票撤销 / 结束项目（审批人） |
+| `/Architectfly` | 切换建筑师飞行（建筑师） |
+
+### MapImage（地图画）
+
+| 命令 | 说明 |
+|------|------|
+| `/mapimage <图片URL> [行列\|auto]` | 用图片生成地图画（png/jpg/jpeg/gif，行列 1~10） |
+| `/mapimagemenu` | 打开地图画 GUI 菜单 |
+
+## 娱乐补充
+
+### redpacket（红包）
+
+| 命令 | 说明 |
+|------|------|
+| `/redpacket <数量> <价格> [lucky\|equal]` | 发巧克力红包 |
+| `/redpacket <数量> box` | 发物品红包（手持潜影盒） |
+| `/redpacket list` / `/redpacket get <标识>` | 查看 / 抢红包 |
+
+### CreeperConfetti（苦力怕烟花）
+
+| 命令 | 说明 |
+|------|------|
+| `/creeperconfetti seteffect` | 手持烟花设置爆炸彩带效果 |
+| `/creeperconfetti reseteffect` | 恢复默认烟花效果 |
+
+## 侧边栏与检测
+
+| 命令 | 说明 |
+|------|------|
+| `/scoreboardguide`（`/sb`） | 开关萌新帮助计分板 |
+| `/serverstatus` | 开关服务器状态计分板（需授权） |
+| `/anticheatdata <玩家>` | 查询玩家客户端检测数据 |
+
 ## 代理（Velocity）
 
 | 命令 | 说明 |

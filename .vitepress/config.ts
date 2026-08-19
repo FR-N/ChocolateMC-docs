@@ -23,7 +23,7 @@ export default defineConfig({
 
     sidebar: [
       {
-        text: '入门',
+        text: '玩家指南',
         items: [
           { text: '首次进服指南', link: '/guide/入门/首次进服' },
           { text: '账号与登录', link: '/guide/入门/账号与登录' },
@@ -32,41 +32,14 @@ export default defineConfig({
         ],
       },
       {
-        text: '生存',
+        text: '玩法指南',
         items: [
-          { text: '聊天与社交', link: '/guide/生存/聊天与社交' },
-          { text: '传送与家', link: '/guide/生存/传送与家' },
-          { text: '常用指令', link: '/guide/生存/常用指令' },
-          { text: '公共设施', link: '/guide/生存/公共设施' },
-        ],
-      },
-      {
-        text: '领地',
-        items: [
+          { text: '生存指南', link: '/guide/生存/生存指南' },
+          { text: '建筑与创作', link: '/guide/建筑与创作/建筑与创作' },
           { text: '领地指南', link: '/guide/领地/领地指南' },
-        ],
-      },
-      {
-        text: '商店经济',
-        items: [
           { text: '商店与抽奖', link: '/guide/商店经济/商店与抽奖' },
-        ],
-      },
-      {
-        text: '科技',
-        items: [
           { text: '粘液科技', link: '/guide/科技/粘液科技' },
-        ],
-      },
-      {
-        text: '世界与子服',
-        items: [
           { text: '世界与子服', link: '/guide/世界子服/世界与子服' },
-        ],
-      },
-      {
-        text: '娱乐',
-        items: [
           { text: '娱乐功能', link: '/guide/娱乐/娱乐功能' },
         ],
       },
@@ -77,7 +50,7 @@ export default defineConfig({
         ],
       },
       {
-        text: '服务器规则',
+        text: '其他',
         items: [
           { text: '用户协议与服务条款', link: '/terms' },
           { text: '联系方式', link: '/联系方式' },
