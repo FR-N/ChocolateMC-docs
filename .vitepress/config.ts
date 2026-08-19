@@ -1,26 +1,40 @@
-// ...existing code...
-export default {
-  title: 'ChocolateMC-docs',
-  // ...existing code...
+import { defineConfig } from 'vitepress'
+
+// https://vitepress.dev/reference/site-config
+export default defineConfig({
+  base: '/',
+  lang: 'zh-CN',
+  title: 'ChocolateMC 文档',
+  description: 'ChocolateMC 我的世界服务器 Wiki',
+  srcDir: 'docs',
+  outDir: 'docs/.vitepress/dist',
+  lastUpdated: false,
+
   themeConfig: {
+    // https://vitepress.dev/reference/default-theme-config
+    nav: [
+      { text: '首页', link: '/' },
+      { text: '玩家指南', link: '/Guide' },
+      { text: '客户端安装', link: '/guide_client' },
+      { text: '服务条款', link: '/terms' },
+      { text: '联系方式', link: '/联系方式' },
+    ],
+
     sidebar: [
       {
         text: '入门指南',
         items: [
           { text: '首次进服指南', link: '/Guide' },
-          { text: '巧克力服务器相关mod等安装指南', link: '/guide_client' },
-          // 可以继续添加其他入门相关文档
-        ]
+          { text: '客户端 / mod 安装指南', link: '/guide_client' },
+        ],
       },
       {
-        text: '服务条款',
+        text: '服务器规则',
         items: [
-          { text: 'Chocolate 服务器玩家用户协议与服务条款', link: '/terms' },
-          // 可以继续添加其他入门相关文档
-        ]
+          { text: '用户协议与服务条款', link: '/terms' },
+          { text: '联系方式', link: '/联系方式' },
+        ],
       },
-      // ...其他分组...
-    ]
-  }
-  // ...existing code...
-}
+    ],
+  },
+})
