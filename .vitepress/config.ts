@@ -7,7 +7,8 @@ export default defineConfig({
   title: 'ChocolateMC 文档',
   description: 'ChocolateMC 我的世界服务器 Wiki',
   srcDir: 'docs',
-  outDir: 'docs/.vitepress/dist',
+  // Cloudflare Pages 期望的产物路径（与 CF 控制台输出目录 .vitepress/dist 对齐）
+  outDir: '.vitepress/dist',
   lastUpdated: false,
 
   themeConfig: {
