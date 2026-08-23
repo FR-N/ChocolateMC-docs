@@ -9,7 +9,7 @@ hero:
   actions:
     - theme: brand
       text: 首次进服指南
-      link: /Guide
+      link: /guide/入门/首次进服
     - theme: alt
       text: 联系方式
       link: /联系方式
